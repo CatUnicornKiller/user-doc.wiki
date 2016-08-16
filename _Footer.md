@@ -1,1 +1,5 @@
-CatUnicornKiller System, Martin Polanka
+CatUnicornKiller System
+
+**Author:** Martin Polanka
+
+**License:** MIT

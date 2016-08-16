@@ -1,7 +1,7 @@
 [[Home]]
 
 [[General Introduction]]
-## Officers
+## [[Officers]]
 [[Nobody]]
 [[Contact Person]]
 [[LORE Assistant]]

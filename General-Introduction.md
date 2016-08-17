@@ -29,6 +29,13 @@ Users with higher privileges has of course same privileges as lower ones and som
 
 ### Layout
 
+Layout of **CUK** pages is divided into four parts: [menu](#menu), [header](#header), [footer](#footer) and [content](#content). This layout is different in public parts of system and is described in [[Public Parts]] page.
+
+#### Menu
+#### Header
+#### Footer
+#### Content
+
 ### Public Parts
 
 In **CUK** there is also some parts of system which are visible even without need of login. There are two different public feature for now: Showroom and Feedback. Showroom is something like hall of fame for **IFMSA** members, current and previous ones. Feedback can be used for giving information from medical exchanges. This information are given by students who went abroad and have experiences with **IFMSA** program. Further description of these services are in separate page.

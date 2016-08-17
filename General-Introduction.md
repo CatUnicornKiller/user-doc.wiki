@@ -2,6 +2,10 @@
 
 Welcome to general information page which should give general information about **CUK** system. All **CUK** users are advised to read this wiki pages with information relevant for their role in **IFMSA** structure.
 
+On this page there can be found section about [users](#users), next [layout and basic terminology](#layout), what parts are [publicly accessible](#public-parts) and [how to register and where to register](#registration).
+
+### Users
+
 Users in **CUK** system are divided into two groups: _officers_ and _incomings_. These two groups are internally divided even more (further information of what can users with particular privileges do are in separate pages):
 
 * Officers
@@ -22,8 +26,6 @@ Users in **CUK** system are divided into two groups: _officers_ and _incomings_.
   * [[Incoming]]
 
 Users with higher privileges has of course same privileges as lower ones and some more in addition (eg. _LEO_ can do same things in system as _Contact Person_ and _Nobody_ and even more).
-
-On this page there can be found section about [layout and basic terminology](#layout), what parts are [publicly accessible](#public-parts) and [how to register and where to register](#registration).
 
 ### Layout
 

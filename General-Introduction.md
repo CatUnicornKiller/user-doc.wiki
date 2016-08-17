@@ -1,6 +1,6 @@
 ## General Introduction
 
-Welcome to general introduction page which should give general information about **CUK** system. All **CUK** users are advised to read this wiki pages with information relevant for their role in **IFMSA** structure.
+Welcome to general introduction page which should give general information about **CUK** system. All **CUK** users are advised to read wiki pages with information relevant for their role in **IFMSA** structure.
 
 On this page there can be found section about [users](#users), next [layout and basic terminology](#layout), what parts are [publicly accessible](#public-parts) and [how to register and where to register](#registration).
 

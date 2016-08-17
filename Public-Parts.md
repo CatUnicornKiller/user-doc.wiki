@@ -4,6 +4,8 @@
 
 Layout of public parts is different than in privately accessible pages. Public layout has same footer and content, but header and menu is different. In fact header and menu is merged into one [header](#header) which contains all necessary things. This ensures bigger place for content and more important things.
 
+![layout](https://rawgithub.com/CatUnicornKiller/user-doc/master/public-parts/layout.svg)
+
 #### Header
 
 ### Showroom

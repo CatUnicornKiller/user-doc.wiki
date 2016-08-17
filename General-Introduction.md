@@ -31,6 +31,8 @@ Users with higher privileges has of course same privileges as lower ones and som
 
 Layout of **CUK** pages is divided into four parts: [menu](#menu), [header](#header), [footer](#footer) and [content](#content). This layout is different in public parts of system and is described in [[Public Parts]] page.
 
+![Layout](https://rawgithub.com/CatUnicornKiller/user-doc/master/general-introduction/layout.svg)
+
 #### Menu
 #### Header
 #### Footer

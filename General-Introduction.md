@@ -37,17 +37,25 @@ Layout of **CUK** pages is divided into four parts: [menu](#menu), [header](#hea
 
 Located at left side of page, contains all accessible page links which are available at the moment.
 
+<kbd>![Menu](https://rawgithub.com/CatUnicornKiller/user-doc/master/general-introduction/menu.png)</kbd>
+
 #### Header
 
 Top part of page with some general headers and most importantly with User navigation.
+
+<kbd>![Header](https://rawgithub.com/CatUnicornKiller/user-doc/master/general-introduction/header.png)</kbd>
 
 #### Footer
 
 Bottom part of page which contains description of IFMSA and some usefull links.
 
+<kbd>![Footer](https://rawgithub.com/CatUnicornKiller/user-doc/master/general-introduction/footer.png)</kbd>
+
 #### Content
 
 Most important place in layout which shows all the stuff.
+
+<kbd>![Content](https://rawgithub.com/CatUnicornKiller/user-doc/master/general-introduction/content.png)</kbd>
 
 ### Public Parts
 

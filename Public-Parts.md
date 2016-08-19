@@ -8,5 +8,9 @@ Layout of public parts is different than in privately accessible pages. Public l
 
 #### Header
 
+Only different part is header which is placed at the top of a page. Alongside logo it contains simple navigation.
+
+<kbd>![Header](https://rawgithub.com/CatUnicornKiller/user-doc/master/public-parts/header.png)</kbd>
+
 ### Showroom
 ### Feedback

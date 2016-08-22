@@ -1,3 +1,3 @@
 ## LORE Assistant
 
-**LORE Assistant** has same privileges and possibilities as [[LEO Assistant]].
+_LORE Assistant_ has same privileges and possibilities as [[LEO Assistant]].

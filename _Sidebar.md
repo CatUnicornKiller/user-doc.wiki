@@ -16,5 +16,5 @@
 * [[Administrator]]
 
 ## Incomings
-* [Nobody](Nobody Incomings)
+* [[Nobody|Incomings Nobody]]
 * [[Incoming]]

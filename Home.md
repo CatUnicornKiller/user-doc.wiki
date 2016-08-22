@@ -24,5 +24,5 @@ This page serves as navigation for all wiki pages.
 * [[Administrator]]
 
 ### Incomings
-* [Nobody](Nobody Incomings)
+* [[Nobody|Incomings Nobody]]
 * [[Incoming]]

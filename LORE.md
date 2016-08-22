@@ -1,3 +1,3 @@
 ## LORE
 
-LORE has same privileges and possibilities as [[LEO]].
+_LORE_ has same privileges and possibilities as [[LEO]].

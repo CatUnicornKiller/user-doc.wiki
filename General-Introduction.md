@@ -22,7 +22,7 @@ Users in **CUK** system are divided into two groups: _officers_ and _incomings_.
   * [[Treasurer]]
   * [[Administrator]]
 * Incomings
-  * [[Nobody|Nobody Incomings]]
+  * [[Nobody|Incomings Nobody]]
   * [[Incoming]]
 
 Users with higher privileges has of course same privileges as lower ones and some more in addition (eg. _LEO_ can do same things in system as _Contact Person_ and _Nobody_ and even more).

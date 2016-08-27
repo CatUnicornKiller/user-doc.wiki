@@ -2,7 +2,7 @@
 
 Welcome to general introduction page which should give general information about **CUK** system. All **CUK** users are advised to read wiki pages with information relevant for their role in **IFMSA** structure.
 
-On this page there can be found section about [users](#users), next [layout and basic terminology](#layout), what parts are [publicly accessible](#public-parts) and [how to register and where to register](#registration).
+On this page there can be found section about [users](#users), next [layout and basic terminology](#layout), what parts are [publicly accessible](#public-parts) and [how to register and where to register](#registration). At the end section about [password renewal](#password-renewal) is placed.
 
 ### Users
 
@@ -81,3 +81,6 @@ Registration of incomings is pretty same as for officers instead of course _ifms
 _Path:_ **Menu** -> one of registration pages -> **Terms of Use** link above registration button
 
 Every user of **CUK** agree with this terms and should be familiar with them. They can change anytime and without previous notice!
+
+### Password renewal
+TODO

@@ -1,29 +1,29 @@
 ## General Introduction
 
-Welcome to general introduction page which should give general information about **CUK** system. All **CUK** users are advised to read wiki pages with information relevant for their role in **IFMSA** structure.
+Welcome to general introduction page which should give general information about **CUK** system. All **CUK** users are advised to read this wiki pages and familiarize with all concepts and possibilities in system.
 
 On this page there can be found section about [users](#users), next [layout and basic terminology](#layout), what parts are [publicly accessible](#public-parts) and [how to register and where to register](#registration). At the end section about [password renewal](#password-renewal) is placed.
 
 ### Users
 
-Users in **CUK** system are divided into two groups: _officers_ and _incomings_. These two groups are internally divided even more (further information of what can users with particular privileges do are in separate pages):
+Users in **CUK** system are divided into two groups: _officers_ and _incomings_. These two groups are internally divided even more:
 
 * Officers
-  * [[Nobody]]
-  * [[Contact Person]]
-  * [[LORE Assistant]]
-  * [[LEO Assistant]]
-  * [[LORE]]
-  * [[LEO]]
-  * [[NORE Assistant]]
-  * [[NEO Assistant]]
-  * [[NORE]]
-  * [[NEO]]
-  * [[Treasurer]]
-  * [[Administrator]]
+  * Nobody
+  * Contact Person
+  * LORE Assistant
+  * LEO Assistant
+  * LORE
+  * LEO
+  * NORE Assistant
+  * NEO Assistant
+  * NORE
+  * NEO
+  * Treasurer
+  * Administrator
 * Incomings
-  * [[Nobody|Incomings Nobody]]
-  * [[Incoming]]
+  * Nobody
+  * Incoming
 
 Users with higher privileges has of course same privileges as lower ones and some more in addition (eg. _LEO_ can do same things in system as _Contact Person_ and _Nobody_ and even more).
 

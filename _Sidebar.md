@@ -1,5 +1,11 @@
 ### [[Home]]
 ### [[General Introduction]]
-### [[Public Parts]]
 ## System functionality
+* [[Showroom]]
+* [[Feedback]]
 * [[Welcome screen]]
+* [[User]]
+* [[Events]]
+* [[Events payment]]
+* [[Faculties management]]
+* [[Others]]

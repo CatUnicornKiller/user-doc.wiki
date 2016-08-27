@@ -18,6 +18,9 @@
 
 ### Unsign from event
 
+### Events payment
+Is described on [[separated page|Events payment]].
+
 ### Coorganizers
 
 ### Generate participants table

@@ -7,5 +7,6 @@
 * [[User]]
 * [[Events]]
 * [[Events payment]]
+* [[IFMSA Remote]]
 * [[Faculties management]]
 * [[Others]]

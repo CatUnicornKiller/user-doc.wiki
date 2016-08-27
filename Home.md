@@ -7,4 +7,3 @@ This page serves as navigation for all wiki pages.
 ## Table of Contents
 * [[Home]]
 * [[General Introduction]]
-* [[Public Parts]]

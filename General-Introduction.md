@@ -64,7 +64,7 @@ In **CUK** there is also some parts of system which are visible even without nee
 #### Layout
 Layout of public parts is different than in privately accessible pages. Public layout has same footer and content, but header and menu is different. In fact header and menu is merged into one [header](#header-1) which contains all necessary things. This ensures bigger place for content and more important things.
 
-![layout](https://rawgithub.com/CatUnicornKiller/user-doc/master/public-parts/layout.svg)
+![layout](https://rawgithub.com/CatUnicornKiller/user-doc/master/general-introduction/layout-public.svg)
 
 ##### Header
 Only different part is header which is placed at the top of a page. Alongside logo it contains simple navigation.

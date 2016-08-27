@@ -29,7 +29,7 @@ Users with higher privileges has of course same privileges as lower ones and som
 
 ### Layout
 
-Layout of **CUK** pages is divided into four parts: [menu](#menu), [header](#header), [footer](#footer) and [content](#content). This layout is different in public parts of system and is described in [[Public Parts]] page.
+Layout of **CUK** pages is divided into four parts: [menu](#menu), [header](#header), [footer](#footer) and [content](#content). This layout is different in public parts of system and is described in [Public Parts](#public-parts) section.
 
 ![Layout](https://rawgithub.com/CatUnicornKiller/user-doc/master/general-introduction/layout.svg)
 
@@ -61,8 +61,18 @@ Most important place in layout which shows all the stuff.
 
 In **CUK** there is also some parts of system which are visible even without need of login. There are two different public feature for now: Showroom and Feedback. Showroom is something like hall of fame for **IFMSA** members, current and previous ones. Feedback can be used for giving information from medical exchanges. This information are given by students who went abroad and have experiences with **IFMSA** program. Further description of these services are in separate page.
 
-* [[Showroom|Public Parts#showroom]]
-* [[Feedback|Public Parts#feedback]]
+#### Layout
+Layout of public parts is different than in privately accessible pages. Public layout has same footer and content, but header and menu is different. In fact header and menu is merged into one [header](#header-1) which contains all necessary things. This ensures bigger place for content and more important things.
+
+![layout](https://rawgithub.com/CatUnicornKiller/user-doc/master/public-parts/layout.svg)
+
+##### Header
+Only different part is header which is placed at the top of a page. Alongside logo it contains simple navigation.
+
+<kbd>![Header](https://rawgithub.com/CatUnicornKiller/user-doc/master/general-introduction/header-public.png)</kbd>
+
+* [[Showroom]]
+* [[Feedback]]
 
 ### Registration
 As stated in [Users](#users) section above, users in **CUK** are divided into two main groups: officers and incomings. According to this registration is also divided into two different pages, one for [officers](#officers) and one for [incomings](#incomings). Information filled during registration are later changeable except _username_, _faculty_ and _country_. There is of course question which checks if users are really humans and medics. On registration users automatically agree with [terms of use](#terms-of-use). After successful registration users will be redirected to login screen and should be able to login into system.

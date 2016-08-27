@@ -8,21 +8,3 @@ This page serves as navigation for all wiki pages.
 * [[Home]]
 * [[General Introduction]]
 * [[Public Parts]]
-
-### Officers
-* [[Nobody]]
-* [[Contact Person]]
-* [[LORE Assistant]]
-* [[LEO Assistant]]
-* [[LORE]]
-* [[LEO]]
-* [[NORE Assistant]]
-* [[NEO Assistant]]
-* [[NORE]]
-* [[NEO]]
-* [[Treasurer]]
-* [[Administrator]]
-
-### Incomings
-* [[Nobody|Incomings Nobody]]
-* [[Incoming]]

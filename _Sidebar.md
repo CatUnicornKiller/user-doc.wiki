@@ -2,4 +2,4 @@
 ### [[General Introduction]]
 ### [[Public Parts]]
 ## System functionality
-* [[hehe]]
+* [[Welcome screen]]

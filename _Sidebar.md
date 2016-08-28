@@ -13,4 +13,3 @@
 * [[CP Tasks]]
 * [[IFMSA Remote]]
 * [[Faculties management]]
-* [[Others]]

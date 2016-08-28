@@ -94,3 +94,6 @@ Every user of **CUK** agree with this terms and should be familiar with them. Th
 
 ### Password renewal
 TODO
+
+### FAQ
+TODO

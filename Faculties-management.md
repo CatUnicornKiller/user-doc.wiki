@@ -8,7 +8,7 @@ System provides part which is responsible for management of faculties which has 
 
 Displays list of all faculties which are currently available in system. New users can register to any of these, this also means that faculty can never be deleted, because of possibility of assigned users. From this page faculty can be added or existing ones can be edited.
 
-<kbd>![Layout](https://rawgithub.com/CatUnicornKiller/user-doc/master/faculties-management/list.png)</kbd>
+<kbd>![List](https://rawgithub.com/CatUnicornKiller/user-doc/master/faculties-management/list.png)</kbd>
 
 ### Add faculty
 * _Who can see this_: NEO Assistant and higher
@@ -16,7 +16,7 @@ Displays list of all faculties which are currently available in system. New user
 
 All displayed information in form has to be filled and complete, but all of them can be later changed. After filling of all possible values **Add faculty** button has to be hit, if successful user will be redirected to [list of faculties](#list-of-all-faculties).
 
-<kbd>![Layout](https://rawgithub.com/CatUnicornKiller/user-doc/master/faculties-management/add.png)</kbd>
+<kbd>![Add](https://rawgithub.com/CatUnicornKiller/user-doc/master/faculties-management/add.png)</kbd>
 
 ### Edit faculty
 * _Who can see this_: NEO Assistant and higher
@@ -24,4 +24,4 @@ All displayed information in form has to be filled and complete, but all of them
 
 Displayed form can be used for change some basic information about faculty. After change of datas **Edit faculty** button have to be pressed, if editation is successful then user should be redirected to [list of faculties](#list-of-all-faculties).
 
-<kbd>![Layout](https://rawgithub.com/CatUnicornKiller/user-doc/master/faculties-management/edit.png)</kbd>
+<kbd>![Edit](https://rawgithub.com/CatUnicornKiller/user-doc/master/faculties-management/edit.png)</kbd>

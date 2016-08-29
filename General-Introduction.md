@@ -6,8 +6,9 @@ On this page there can be found section about [users](#users), next [layout and 
 
 ### Users
 
-Users in **CUK** system are divided into two groups: _officers_ and _incomings_. These two groups are internally divided even more:
+Users in **CUK** system are divided into three groups: _guests_, _officers_ and _incomings_. Guests are users who do not have account in system (aka public visitors), the two remaining groups are internally divided even more:
 
+* Guests
 * Officers
   * Nobody
   * Contact Person

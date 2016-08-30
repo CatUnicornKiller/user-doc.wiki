@@ -8,6 +8,14 @@
 * _Who can see this_: LEO Assistant and higher
 * _Path_: **Menu** -> **Officers Management** -> **List of Officers** -> click on desired **officer** in list
 
+### Modify events points
+* _Who can see this_: LEO Assistant and higher
+* _Path_: **Menu** -> **Officers Management** -> **List of Officers** -> click on desired **officer** in list
+
+### Modify coorganized events points
+* _Who can see this_: LEO Assistant and higher
+* _Path_: **Menu** -> **Officers Management** -> **List of Officers** -> click on desired **officer** in list
+
 ### Change role of officer
 * _Who can see this_: LEO Assistant and higher
 * _Path_: **Menu** -> **Officers Management** -> **List of Officers** -> click on desired **officer** in list -> click on **Edit** link near current role

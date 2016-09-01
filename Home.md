@@ -12,7 +12,7 @@ This page serves as navigation for all wiki pages.
 * [[Showroom]]
 * [[Feedback]]
 * [[Welcome screen]]
-* [[User]]
+* [[Account management]]
 * [[Incomings]]
 * [[Officers]]
 * [[Contact Persons]]

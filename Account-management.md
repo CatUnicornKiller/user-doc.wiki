@@ -1,4 +1,6 @@
-## User profile
+## Account management
+
+User account management tools are listed in **User menu** which is situated at right top corner of screen in form of hover dropdown navigation. There few links can be found, most important is **Profile Info** which shows account information about user, another handy link is **Logout** which causes user to logout from system.
 
 ### Profile editation
 * _Who can see this_: Nobody and higher

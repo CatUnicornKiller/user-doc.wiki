@@ -4,7 +4,7 @@
 * [[Showroom]]
 * [[Feedback]]
 * [[Welcome screen]]
-* [[User]]
+* [[Account management]]
 * [[Incomings]]
 * [[Officers]]
 * [[Contact Persons]]

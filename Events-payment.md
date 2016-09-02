@@ -22,4 +22,4 @@
 * _Who can see this_: NEO Assistant and higher
 * _Path_: **Menu** -> **Management** -> **List of Transactions** -> click on **Generate table** button
 
-<kbd>![Transaction table](https://rawgithub.com/CatUnicornKiller/user-doc/master/events-payment/transaction-table.png)</kbd>
+<kbd>![Transaction table](https://rawgithub.com/CatUnicornKiller/user-doc/master/events-payment/transactions-table.png)</kbd>

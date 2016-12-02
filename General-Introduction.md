@@ -1,6 +1,6 @@
 ## General Introduction
 
-Welcome to general introduction page which should give general information about **CUK** system. All **CUK** users are advised to read this wiki pages and familiarize with all concepts and possibilities in system.
+Welcome to general introduction page which should give some basic info about **CUK** system. All **CUK** users are advised to read this wiki pages and familiarize with all concepts and possibilities in system.
 
 On this page there can be found section about [users](#users), next [layout and basic terminology](#layout), what parts are [publicly accessible](#public-parts) and [how to register and where to register](#registration). At the end sections about [password renewal](#password-renewal) and [FAQ](#faq) is placed.
 

@@ -1,6 +1,6 @@
 ## Account management
 
-User account management tools are listed in **User menu** which is situated at right top corner of screen in form of hover dropdown navigation. There few links can be found, most important is **Profile Info** which shows account information about user, another handy link is **Logout** which causes user to logout from system.
+User account management tools are listed in **User menu** which is situated at right top corner of screen in form of hover dropdown navigation. In there, few links can be found, most important is **Profile Info** which shows account information about user, another handy link is **Logout** which causes user to logout from system.
 
 <kbd>![Edit profile](https://rawgithub.com/CatUnicornKiller/user-doc/master/account-management/edit.png)</kbd>
 

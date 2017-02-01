@@ -85,6 +85,12 @@
 
 ## Incomings
 
+### Incoming profile
+* _Path_: **Menu** -> **Incomings Management** -> **Registered Incomings** -> click on desired **incoming** in list
+
+### Hosting IFMSA hierarchy
+* _Path_: **Menu** -> **Incomings Management** -> **IFMSA Hierarchy**
+
 ### List of registered incomings
 * _Path_: **Menu** -> **Incomings Management** -> **Registered Incomings**
 

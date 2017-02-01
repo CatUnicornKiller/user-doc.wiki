@@ -26,13 +26,11 @@ Under the list of incomings there are *List of Events* and *List of Coorganized 
 
 ## CP Tasks
 
-### Tasks overview
+Set of tasks can be bounded with some particular incoming assigned to Contact Person. It is a list of things you should do during your work as Contact Person. This list can be different for every incoming of yours and is defined by your commanding officers.
 
-* _Path_: **Menu** -> **CP Section** -> **My Tasks**
+Overview of all tasks can be found in `CP Section` under `My Tasks` link. This will lead you to page with the list of all yours incomings with the information about how many tasks you finished and the overall number of tasks. Details about particular incoming can be viewed after clicking on the name or photo.
 
-### Tasks detail
-
-* _Path_: **Menu** -> **CP Section** -> **My Tasks** -> click on desired **incoming tasks detail**
+On the tasks detail page there is short profile information about incoming and then set of tasks assigned to you. You can finish task with switching checkbox near the header, finished tasks will have there a tick sign. After successful editation of finished or unfinished tasks do not forget to persist data by clicking on `Save` button.
 
 ## Events
 
@@ -67,11 +65,3 @@ If coorganizers can be added they can also be deleted. Again as for adding coorg
 ### Generate Participants Table
 
 Generation of participants table is allowed only to author of event and then to the commanding officers. Generation button is located under *Participants* list on event details page and is named `Generate Participants Table`. Generated participants table reflects list of participants which is visible at event detail page and adds some more information to it. After clicking on generate table link your browser should prompt you to download XLSX table file.
-
-## Incomings
-
-### Incoming profile
-* _Path_: **Menu** -> **Incomings Management** -> **Registered Incomings** -> click on desired **incoming** in list
-
-### Hosting IFMSA hierarchy
-* _Path_: **Menu** -> **Incomings Management** -> **IFMSA Hierarchy**

@@ -1,48 +1,43 @@
 # Registered User
 
+_Registered User_ is a basic role in **CUK** if you register in system this role will be assigned to you by default. There is not much to do or see in system except for account management.
+
 ## Registration
-As stated in [Users](#users) section above, users in **CUK** are divided into two main groups: officers and incomings. According to this registration is also divided into two different pages, one for [officers](#officers) and one for [incomings](#incomings). Information filled during registration are later changeable except _username_, _faculty_ and _country_. There is of course question which checks if users are really humans and medics. On registration users automatically agree with [terms of use](#terms-of-use). After successful registration users will be redirected to login screen and should be able to login into system.
 
-### Officers
-_Path:_ **Menu** -> **Registration of Officers**
+Users in **CUK** are divided into two main groups: officers and incomings. According to this, registration is also divided in two different pages, one for officers and one for incomings. Links to registration are in the sidebar, for officers it is `Registration of Officers` and for incomings `Registration of Incomings`.
 
-Only difference between registrations is possibility for officers to add _ifmsa.org_ credentials. This datas have to be filled only by officers which have account in _ifmsa.org_ database! These credentials are then used only during parsing information from _ifmsa.org_, this feature is available only for officers with privileges _LEO_/_LORE_ and above.
+Information filled during registration are later changeable except _username_, _faculty_ and _country_. The last step of registration is question which checks if you are really human and most importantly medic. During registration you automatically agree with terms of use which are accessible through `Terms of Use` link under registration for. After successful registration you should be redirected to login screen and should be able to login into system with your credentials.
 
-### Incomings
-_Path:_ **Menu** -> **Registration of Incomings**
+Only difference between registration for officers and incomings is possibility for officers to add _ifmsa.org_ credentials. These data have to be filled only by officers which have account in [ifmsa.org](www.ifmsa.org) database! These credentials are then used only during parsing information from [ifmsa.org](www.ifmsa.org), this feature is available only for officers with privileges _LEO_/_LORE_ and above.
 
-Registration of incomings is pretty same as for officers instead of course _ifmsa.org_ credentials which are not needed for incomings.
+Every user of **CUK** agree with terms of use and should be familiar with them. They can change anytime and without previous notice!
 
-### Terms of Use
-_Path:_ **Menu** -> one of registration pages -> **Terms of Use** link above registration button
+## Password Renewal
 
-Every user of **CUK** agree with this terms and should be familiar with them. They can change anytime and without previous notice!
+If you forgot your password do not worry, **CUK** is able to handle this situation.
 
-## Password renewal
-TODO
+@todo
 
 ## FAQ
-TODO
 
-## Account management
+Some of the interesting questions and of course answers to them can be found in FAQ (Frequently Asked Questions). Which can be found under `FAQ` link in the left sidebar menu.
 
-User account management tools are listed in **User menu** which is situated at right top corner of screen in form of hover dropdown navigation. In there, few links can be found, most important is **Profile Info** which shows account information about user, another handy link is **Logout** which causes user to logout from system.
+## Account Management
+
+User account management tools are listed in `User Menu` which is situated at right top corner of screen in form of hover dropdown navigation. In there, few links can be found, most important is `Profile Info` which shows account information about user, another handy link is `Logout` which will logout you from system.
 
 <kbd>![Edit profile](https://rawgithub.com/CatUnicornKiller/user-doc/master/account-management/edit.png)</kbd>
 
-### Profile editation
-* _Path_: **User Menu** -> **Profile Info**
+### Profile Editation
 
-This page allows user to change all editable information about his/her account, after change **Edit user info** button has to be clicked. Users with privileges _LEO_ or higher can set here their **ifmsa.org** credentials. Officers in general have more personal details which they can fill, this information can be further processed and even uploaded to **ifmsa.org** database on demand (more on this subject can be found [[here|Officers#upload-additional-information]]).
+Accessible through `Profile Info` link in `User Menu`. This page allows you to change all editable information about your account, after change `Edit User Info` button has to be clicked. Users with privileges _LEO_ or higher can set their **ifmsa.org** credentials. Officers in general have more personal details which can be filled, these details can be further processed and even uploaded to **ifmsa.org** database on demand.
 
-### Password change
-* _Path_: **User Menu** -> **Profile Info** -> click on **Change password** button
+#### Password Change
 
-During password change old password has to be filled which is obviously due to security reasons. To prevent typing errors users have to write new password twice to be sure that they set the right one.
+Change of password is accessible through profile editation page and `Change Password` button. During password change old password has to be filled due to security reasons. To prevent typing errors you have to write new password twice to be sure that the right one was set.
 
 <kbd>![Change password](https://rawgithub.com/CatUnicornKiller/user-doc/master/account-management/password.png)</kbd>
 
-### Delete profile image
-* _Path_: **User Menu** -> **Profile Info** -> click on **trash** button above profile image
+#### Delete Profile Image
 
-Nothing extraordinary here, this will delete profile image and default one will be used instead of deleted one.
+Profile image can be either newly uploaded through profile editation page or only deleted. This is done through `trash` button above profile image which will delete profile image and default one will be used instead of the deleted one.

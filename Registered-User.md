@@ -14,9 +14,11 @@ Every user of **CUK** agree with terms of use and should be familiar with them. 
 
 ## Password Renewal
 
-If you forgot your password do not worry, **CUK** is able to handle this situation.
+If you forgot your password do not worry, **CUK** is able to handle this situation. After unsuccessful login there will be displayed alert message `Forgot your password? You may recover it here!` where word `here` is link which will take you to password recovery page.
 
-@todo
+In here you have to fill your username and your email which you are currently using in the system. If you entered corrected credentials then email will be sent to your email address after clicking on `Send Email` button.
+
+Email should arrive immediatelly and in its content you can find link back to **CUK**. On this page password can be changed to new one. After that login into system should be possible only with newly configured password. Please note that link for password recovery is valid on for **10 minutes**.
 
 ## FAQ
 

@@ -15,3 +15,5 @@ Whole cards with country flags and names are clickable and will take you to coun
 On the add feedback page you can just fill all your details and then answer questions about your exchange. At the end there is simple human detector which should be enough to separate machines from medics. If you are satisfied with all answer just submit form with `Add Feedback` button and your feedback will be inserted into system. Please note that after submission feedback cannot be changed.
 
 Details about particular feedback are accessible through `Name` column in the list of feedback from particular country. In here all information given in the add feedback form are displayed which implies if you add feedback into **CUK** all other guests can see it too.
+
+Additionally you can generate files in PDF format from particular feedback. You can have either PDF which is fitted for printing (there are less colors) or PDF with background and colors. This PDFs will contain all information which are visible on particular feedback details page.

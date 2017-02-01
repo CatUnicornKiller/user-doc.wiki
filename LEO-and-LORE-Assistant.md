@@ -54,29 +54,6 @@
 ### Generate table of incomings/outgoings
 * _Path_: **Menu** -> **IFMSA Remote** -> **List of Incomings** or **List of Outgoings** -> **Generate table** button under list
 
-## Incomings
-
-### List of registered incomings
-* _Path_: **Menu** -> **Incomings Management** -> **Registered Incomings**
-
-### Incomings login log
-* _Path_: **Menu** -> **Incomings Management** -> **Login log**
-
-### General information
-* _Path_: **Menu** -> **Incomings Management** -> **General Information**
-
-### General information editation
-* _Path_: **Menu** -> **Incomings Management** -> **General Information** -> click on **Edit this article** button on section which should be edited
-
-### Faculty information
-* _Path_: **Menu** -> **Incomings Management** -> **Faculty Information**
-
-### Faculty information editation
-* _Path_: **Menu** -> **Incomings Management** -> **Faculty Information** -> click on **Edit this article** button
-
-### Change role of incoming
-* _Path_: **Menu** -> **Incomings Management** -> **Registered Incomings** -> click on desired **incoming** in list -> click on **Edit** link on role row in table
-
 ## Officers
 
 ### List of officers
@@ -105,3 +82,26 @@
 
 ### Delete additional information request
 * _Path_: **Menu** -> **Officers Management** -> **List of Officers** -> click on desired **officer** in list -> click on **Delete request** link near desired request
+
+## Incomings
+
+### List of registered incomings
+* _Path_: **Menu** -> **Incomings Management** -> **Registered Incomings**
+
+### Incomings login log
+* _Path_: **Menu** -> **Incomings Management** -> **Login log**
+
+### General information
+* _Path_: **Menu** -> **Incomings Management** -> **General Information**
+
+### General information editation
+* _Path_: **Menu** -> **Incomings Management** -> **General Information** -> click on **Edit this article** button on section which should be edited
+
+### Faculty information
+* _Path_: **Menu** -> **Incomings Management** -> **Faculty Information**
+
+### Faculty information editation
+* _Path_: **Menu** -> **Incomings Management** -> **Faculty Information** -> click on **Edit this article** button
+
+### Change role of incoming
+* _Path_: **Menu** -> **Incomings Management** -> **Registered Incomings** -> click on desired **incoming** in list -> click on **Edit** link on role row in table

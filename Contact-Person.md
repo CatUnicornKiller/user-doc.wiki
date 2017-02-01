@@ -12,15 +12,17 @@ Welcome screen is visible after you successfully login into system. This page se
 - **Events photos** is section which show some randomly chosen images from events which was organized through **CUK** system.
 - **CUK statistics** is some kind of statistics and interesting information with few numbers relevant to **CUK** and that particular instance of this system.
 
-## Contact Persons
+## Introduction
 
-### Introduction
+Introduction to your Contact Person role can be found in `CP Section` under `CP Introduction` link. On the corresponding page you can find text written by your commanding officers which should contain all information about your clerkship as Contact Person.
 
-@todo
+## Profile
 
-### CP profile
+Your Contact Person profile is located in `CP Section` under `My Profile` link. If you visit this page you will see your profile containing information and details about your work as Contact Person.
 
-@todo
+First there is some summary of your user account and right after that in *List of Incomings* section you can find incomings which were assigned to you. Every item in the list is collapsible and in the revealed details there is link to the PDF which contains information about particular incoming. In addition there is also link to task manager concerning particular incoming which will be described later on.
+
+Under the list of incomings there are *List of Events* and *List of Coorganized Events*. The first one displays events which were organized directly by you and the second one evets in which you were set as coorganizer. In both tables the last column is named *Points* and it represents number of points which were assigned to you for the particular event. Further details about events can be displayed by clicking on event names.
 
 ## CP Tasks
 

@@ -9,16 +9,13 @@ This page serves as navigation for all wiki pages.
 * [[General Introduction]]
 
 ### Officers
+* [[Guest]]
 * [[Registered User]]
 * [[Contact Person]]
-* [[LORE Assistant]]
-* [[LEO Assistant]]
-* [[LORE]]
-* [[LEO]]
-* [[NORE Assistant]]
-* [[NEO Assistant]]
-* [[NORE]]
-* [[NEO]]
+* [[LEO and LORE Assistant]]
+* [[LEO and LORE]]
+* [[NEO and NORE Assistant]]
+* [[NEO and NORE]]
 * [[Treasurer]]
 * [[Administrator]]
 

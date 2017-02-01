@@ -1,5 +1,13 @@
 # LEO and LORE
 
+## Welcome Screen
+
+### News
+
+News can be added only by users with _LEO_ privileges or higher. This can be done through **Add News** button on welcome screen. Deletion of news is also possible and again it can be done only with _LEO_ privileges or higher. For purposes of deletion there is **trash** button on each news card.
+
+<kbd>![Add News](https://rawgithub.com/CatUnicornKiller/user-doc/master/welcome-screen/add-news.png)</kbd>
+
 ## Officers
 
 ### Modify IFMSA credentials

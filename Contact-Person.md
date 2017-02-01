@@ -36,57 +36,37 @@ Under the list of incomings there are *List of Events* and *List of Coorganized 
 
 ## Events
 
-Events are trips or meetings organized by officers on which incomings can signup and eventually take part in them. Events can be public or faculty-private, users usually can see only those which belongs to their faculty or are public. Incomings are able to signup for events and even pay for them using integrated payment gateway.
+Events are trips or meetings organized by officers on which incomings can signup and eventually take part in them. Events can be public or faculty-private and incomings usually can see only those which belongs to their faculty or are public. Incomings are able to signup for events and even pay for them using integrated payment gateway.
 
-### Events calendar
-* _Path_: **Menu** -> **Events** -> **Events calendar**
+Calendar which contains all events can be found in `Events` section under `Events calendar` link. This will lead you to page where you can see all possible events which are suitable for you, if they match given filtering options. Events are displayed in cards which should give you overall picture about particular event. Details about events can be displayed after clicking on `Event Details` link.
 
-In there you can see all possible events which are suitable for you if they match given filtering options. Events are displayed in some sort of cards which should give you overall picture about particular event. Details about events can be displayed after clicking on _Event Details_ link.
+All possible detail about event which organizer gave during event creation are then visible here. Additionally author and other suitable officers can upload images which are related to event, get to modification page or even delete event from here. At the bottom of event detail there is table of participant in where all signup incomings are displayed.
 
-### Add event
-* _Path_: **Menu** -> **Events** -> **Add Event**
+### Add Event
 
-All Contact Persons can create events, public ones or faculty-private ones. These events are then visible in events calendar to suitable users. During creation there are few details which should be given. _Event name_ is human readable identifier of trip. _Start date and time_ and _End date and time_ are rough date and time expectation of event. Interesting field is _Signup deadline_ this date is maximal timepoint from which event is sealed and incomings cannot signup for it. Quite important is _Price_ value, this indicates amount of money which incomings will pay using payment gateway. _Capacity_ value stands for maximum number of signup incomings. Uploaded image _Event logo_ will be visible in events calendar.
+Events can be added through `Events` section and `Add Event` link which will redirect you to the form. All Contact Persons can create events, public ones or faculty-private ones. These events are then visible in events calendar to suitable users. During creation there are few details which should be given. _Event name_ is human readable identifier of trip. _Start date and time_ and _End date and time_ are rough date and time expectation of event. Interesting field is _Signup deadline_ this date is maximal timepoint from which event is sealed and incomings cannot signup for it. Quite important is _Price_ value, this indicates amount of money which incomings will pay using payment gateway. _Capacity_ value stands for maximum number of signup incomings. Uploaded image _Event logo_ will be visible in events calendar.
 
-### Event profile
-* _Path_: **Menu** -> **Events** -> **Events calendar** -> click on desired **event**
+### Modify or Delete Event
 
-All possible detail about event which organizer gave during event creation are visible here. Plus author and other suitable officers can upload images which are related to event, get to modification page or even delete event from here. At the bottom of event detail there is table of participant in where all signup incomings are displayed.
+CP which created event can of course modify it, this privilege is also given to LEOs and LOREs of faculty where event was created and then to NEO Assistans and users with higher privileges. To modify particular event just go to its details page and hit `Modify Event` button at the bottom of the page. All form fields in editation form are same as for add event form, therefore no further description is needed. If you want to upload images to event, this can done through _drag 'n drop_ field on event detail page. Note that event cannot be private in sense of nobody can see it, only faculty-private and public events are allowed.
 
-### Modify event
-* _Path_: **Menu** -> **Events** -> **Events calendar** -> click on desired **event** -> click on **Modify event** button
+As for modification, event have to be deleted through event details page where there is `Delete Event` button. For this action same access rules are configured as for event modification. Therefore there is only limited number of users who can do this. After triggering deletion there is no way back, this action is irreversible from the perspective of normal user.
 
-CP which created event can of course modify it, this privilege is also given to LEOs and LOREs of faculty where event was created and then to NEO Assistans and users with higher privileges. All form fields in editation form are same as for add event form, therefore no further description is needed. If you want to upload images to event, this can done through _drag 'n drop_ field on event detail page. Note that event cannot be private in sense of nobody can see it, only faculty-private and public events are allowed.
+### Upload and Delete Event Image
 
-### Delete event
-* _Path_: **Menu** -> **Events** -> **Events calendar** -> click on desired **event** -> click on **Delete event** button
+Images to particular event can be uploaded on event details page. There is clickable _drag 'n drop_ area to which desirable images can be dropped. Uploading works like expected, after uploading images they should appear in images list and be visible to every person who can view particular event. There is limit on uploaded files and limit of file size which are set by **CUK** administrator in web application configuration, recommended value is 20 for image count and 5MB for filesize, but this values can be further extended in case of need.
 
-For this action same access rules are set as for event modification. Therefore there is only limited number of users who can do this. After triggering deletion there is no way back, this action is irreversible (from the perspective of user).
+Deletion of uploaded images is of course also possible. At the right top of every image in images list on event details page there should be `trash` button. After clicking on it, particular image should be deleted and one image slot should be released. Note that this operation cannot be undone.
 
-### Upload event image
-* _Path_: **Menu** -> **Events** -> **Events calendar** -> click on desired **event** -> drag 'n drop image on **upload area**
+### Manage Coorganizers
 
-Works like expected, after uploading images they should appear in images list and be visible to every person who can view particular event. There is limit on uploaded files and limit of file size which are set by **CUK** administrator in web application configuration, recommended value is 20 for image count and 5MB for filesize, but this values can be further extended in case of need.
+Event can have more organizers, there is only one main organizer but there can be up to two coorganizers which are helping with event. Only main organizer/author of event can add another coorganizers. This is done through `Add Coorganizer` link on the event details page. In the displayed list on add coorganizer page select the one which helps you with event and then just confirm your choice with `Add Coorganizer` button.
 
-### Delete event image
-* _Path_: **Menu** -> **Events** -> **Events calendar** -> click on desired **event** -> click on **trash** button above desired image
+If coorganizers can be added they can also be deleted. Again as for adding coorganizer, only main author of event can delete another coorganizers from event. And it can be done on event details page where all coorganizers should have a `trash` image next to them. By clicking on this image coorganizer will be deleted from the event.
 
-This action will delete image from particular event and causes release of one image slot. Note that this operation cannot be undone.
+### Generate Participants Table
 
-### Add Coorganizer
-* _Path_: **Menu** -> **Events** -> **Events calendar** -> click on desired **event** -> click on **Add coorganizer** link
-
-Event can have more organizer, there is only one main organizer but there can be up to two coorganizers which are helping with event. Only main organizer/author of event can add another coorganizers. In the list displayed on add coorganizer page select the one which helps you with event and then just confirm your choise.
-
-### Delete Coorganizer
-* _Path_: **Menu** -> **Events** -> **Events calendar** -> click on desired **event** -> click on **trash** button near desired coorganizer
-
-Again as for adding coorganizer also in this case only main author of event can delete another coorganizers from event. This action is irreversible but can be redo by readding the same person as coorganizer again.
-
-### Generate participants table
-* _Path_: **Menu** -> **Events** -> **Events calendar** -> click on desired **event** -> click on **Generate participants table** link under list of participants
-
-Generation of participants table is allowed only to author of event and then to his/hers commanding officers. Participants table reflects list of participants which is visible at event detail page and adds some information to it. After clicking on generate table link your browser should prompt you to download XLSX table file.
+Generation of participants table is allowed only to author of event and then to the commanding officers. Generation button is located under *Participants* list on event details page and is named `Generate Participants Table`. Generated participants table reflects list of participants which is visible at event detail page and adds some more information to it. After clicking on generate table link your browser should prompt you to download XLSX table file.
 
 ## Incomings
 

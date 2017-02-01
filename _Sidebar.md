@@ -1,15 +1,19 @@
 ### [[Home]]
+
 ### [[General Introduction]]
-## System functionality
-* [[Showroom]]
-* [[Feedback]]
-* [[Welcome screen]]
-* [[Account management]]
-* [[Incomings]]
-* [[Officers]]
-* [[Contact Persons]]
-* [[Events]]
-* [[Events payment]]
-* [[CP Tasks]]
-* [[IFMSA Remote]]
-* [[Faculties management]]
+
+## Officers
+
+* [[Guest]]
+* [[Registered User]]
+* [[Contact Person]]
+* [[LEO and LORE Assistant]]
+* [[LEO and LORE]]
+* [[NEO and NORE Assistant]]
+* [[NEO and NORE]]
+* [[Treasurer]]
+* [[Administrator]]
+
+## Incomings
+
+* [[Incoming]]

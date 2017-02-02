@@ -4,20 +4,25 @@ LEO and LORE Assistants have the same set of permission and things which they ca
 
 ## IFMSA Remote
 
-### List of Incomings
-* _Path_: **Menu** -> **IFMSA Remote** -> **List of Incomings**
+In **CUK** you can access information from *ifmsa.org* database in more sorted and appealing way and even generate PDFs from obtained information. Please note that data from *ifmsa.org* are loaded on demand which means that it can take more time than loading other pages. Additionally you need to provide your *ifmsa.org* credentials to be able to access remote information.
 
-### List of Outgoings
-* _Path_: **Menu** -> **IFMSA Remote** -> **List of Outgoings**
+For local assistants *ifmsa.org* credentials has to be configured by their commanding officers and cannot be set by themselves. This feature is accessible only to LEO/LORE and higher.
 
-### Generate Table of Incomings/Outgoings
-* _Path_: **Menu** -> **IFMSA Remote** -> **List of Incomings** or **List of Outgoings** -> **Generate table** button under list
+### List of Incomings and Outgoings
+
+Pages containing lists of incomings and outgoings from *ifmsa.org* can be found in the `IFMSA Remote` section in the sidebar. In here there are two links both leading to almost identical pages, but one is displaying incomings and the other one outgoings.
+
+Items in the lists can be filtered by the form above table, by default only persons from current year are displayed. In the table there are some information about each person and clickable name which will lead you to the page with details about incoming or outgoing.
+
+All displayed persons in the list and some of their details can be squeezed in the external table file. This can be done by `Generate Table` button under the list of persons. After clicking on it you will be prompted to download generated XLSX file.
 
 ### Person Detail
-* _Path_: **Menu** -> **IFMSA Remote** -> **List of Incomings** or **List of Outgoings** -> click on desired **person link** in table
 
-### Generate PDF
-* _Path_: **Menu** -> **IFMSA Remote** -> **List of Incomings** or **List of Outgoings** -> click on desired **person link** in table -> choose pdf type which will be generated and hit **Generate** button
+Particular details about person are accessible through clicking on the name of the person in the list of incomings or outgoings. In here you can find merged information from 3 sources from *ifmsa.org* in the form of simple table with data and even links to files.
+
+From previous details you can generate PDF file this is possible trough selection of type of the PDF and then clicking on `Generate` button. The information and structure of the PDF will be different in all types and even more information can be prompted to fill in by you. This might concern for example final department or accommodation. After filling all the needed details generate PDF by clicking on `Generate PDF` button.
+
+Please note that generated PDF cannot be accessed later (with some particular link), this means if you want to share it with someone, you have to download it and share it using some other network mechanism (send by email, etc.).
 
 ## Contact Persons
 

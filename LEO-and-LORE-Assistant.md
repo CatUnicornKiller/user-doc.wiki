@@ -60,34 +60,41 @@ On the officers detail page there are two sections `List of Events` and `List of
 
 The last column of both tables contains field in which points for organization of event or coorganization can be assigned. After you assign all points you wanted, you have to save the state by clicking on `Modify Points` or `Modify Coorganization Points` buttons.
 
-## Incomings
+## Incomings Management
 
-### Incoming profile
-* _Path_: **Menu** -> **Incomings Management** -> **Registered Incomings** -> click on desired **incoming** in list
+Like for officers you as the local assistant are able to view and manage incomings registered in **CUK** system. Please note that registered incomings are not internally bounded with the ones from the *IFMSA Remote* section, so they cannot for instance see details about their contact persons in the system.
 
-### Hosting IFMSA hierarchy
-* _Path_: **Menu** -> **Incomings Management** -> **IFMSA Hierarchy**
+The list of registered incomings is accessible through `Incomings Management` section and `List of Incomings` link. Again as for officers even there is list of all incomings in the system but you might have access to personal details only to the few ones from your faculty. NEO Assistants or NORE Assistants and higher have access to the incomings from all faculties.
 
-### List of registered incomings
-* _Path_: **Menu** -> **Incomings Management** -> **Registered Incomings**
+The list of incomings can be filtered through the form above table, do not forget to apply filters by clicking on `Filter` button. The list can be also sorted by the columns which can be done through clicking on the appropriate arrows. Incomings which are accessible by you have clickable names which will lead you to their profiles.
 
-### Incomings login log
-* _Path_: **Menu** -> **Incomings Management** -> **Login log**
+### Profile of Incoming
 
-### General information
-* _Path_: **Menu** -> **Incomings Management** -> **General Information**
+On the profile page of incoming you can find personal details and information concerning incoming activity in **CUK** system which is currently represented with only *Signed Up Events* section.
 
-### General information editation
-* _Path_: **Menu** -> **Incomings Management** -> **General Information** -> click on **Edit this article** button on section which should be edited
+Even incomings need to have configured one basic role *incoming* which will make available events and other parts of system which are not visible to the basic role *registered users*. To change role of incoming hit the `Edit` link located near to current incoming role in his/hers profile. After that you will be prompted to select the role which particular incoming should have, if you are done your choice have to be saved by clicking on `Change Role` button.
 
-### Faculty information
-* _Path_: **Menu** -> **Incomings Management** -> **Faculty Information**
+*Signed Up Events* section contains list of events for which particular incoming is signed to alongside with information if he/she paid for the event. Event names should be clickable so you can visit detail page concerning the event.
 
-### Faculty information editation
-* _Path_: **Menu** -> **Incomings Management** -> **Faculty Information** -> click on **Edit this article** button
+### Login Log
 
-### Change role of incoming
-* _Path_: **Menu** -> **Incomings Management** -> **Registered Incomings** -> click on desired **incoming** in list -> click on **Edit** link on role row in table
+For registered incomings there is again bonus feature called login log where you can find last 50 logins performed by incomings into system. These statistics are available through `Incomings Management` sidebar section and `Login Log` link.
+
+### Hosting IFMSA Hierarchy
+
+Accessible through `Incomings Management` sidebar section and `IFMSA Hierarchy` link. In here some simple overview of the current commanding officers can be found. Officers are displayed in some sort of card with their photo, names, emails and faculty name. Hierarchy goes from the top positions (NEO, NORE) to the bottom ones (LEO and LORE Assistants). Local officers are taken only from your faculty and not the global ones. Hierarchy corresponds to the current state in the system and the same one is visible to the incomings.
+
+### General Information for Incomings
+
+*General Information* is article visible to incomings from all faculties in which some general description can be written. Article is divided into four parts: *Introduction*, *Before Clerkship*, *During Clerkship* and *After Clerkship*. All parts are individually editable with the `Edit This Article` button right below them.
+
+Editation of articles is done through rich text editor which is able to do most of the needed formatting. It can even handle images uploading and videos embedding. If your editations are done save your changes by clicking on `Edit Page` button.
+
+### Faculty Information for Incomings
+
+Unlike General Information, *Faculty Information* is supposed to be displayed only to the incomings from your faculty. In here you can specify some specialities concerning your faculty which incomings should know.
+
+Again editation of article is done through `Edit This Article` button which will lead you to the rich text editor. If you are done editing do not forget to save your changes by clicking on `Edit Page` button.
 
 ## Contact Persons Management
 
@@ -112,6 +119,10 @@ On the officer profile find *List of Incomings* section which contains collapsib
 Deletion of assigned incomings is also possible. To achieve that just go to the profile of the contact person with desired incoming and in *List of Incomings* section click on the `trash` button near incoming name. This will remove assignment and contact person will not see the incoming in his/hers list anymore.
 
 ## CP Tasks
+
+### Default Tasks Management
+
+@todo
 
 ### List of Default Tasks
 * _Path_: **Menu** -> **Officers Management** -> **Default Tasks Manager**

@@ -1,57 +1,50 @@
 # NEO and NORE Assistant
 
-## Faculties management
+NEO and NORE Assistants are the roles which can be taken as the most powerfull in the system. Local officers are only able to modify and sometimes even see only faculty information/officers/incomings. This changes now with National Assistants who should be able to see and modify information from across all faculties.
 
-System provides part which is responsible for management of faculties which has to be selected on registration. This whole section is of course accessible only for users with higher privileges. Faculty of user cannot be changed in any way after registration, also faculties itself cannot be deleted after addition, these actions can possibly have unforseen consequences.
+## Faculties Management
 
-### List of all faculties
-* _Path_: **Menu** -> **Management** -> **List of Faculties**
+System provides part which is responsible for management of faculties which are selected on users registration. This whole section is of course accessible only for users with higher privileges. Faculty of user cannot be changed in any way after registration, also faculties itself cannot be deleted after addition, that is because these actions can possibly have unforseen consequences.
 
-Displays list of all faculties which are currently available in system. New users can register to any of these, this also means that faculty can never be deleted, because of possibility of assigned users. From this page faculty can be added or existing ones can be edited.
+List of all currently active faculties in the system is available through `Management` sidebar section and `List of Faculties` link. In here you can see list of all faculties which are currently available in system. New users can register to any of these, this also means that faculty can never be deleted, because of possibility of assigned users.
 
 <kbd>![List](https://rawgithub.com/CatUnicornKiller/user-doc/master/faculties-management/list.png)</kbd>
 
-### Add faculty
-* _Path_: **Menu** -> **Management** -> **List of Faculties** -> **Add faculty** button under list of faculties
-
-All displayed information in form has to be filled and complete, but all of them can be later changed. After filling of all possible values **Add faculty** button has to be hit, if successful user will be redirected to [list of faculties](#list-of-all-faculties).
+New faculties can be then added by clicking on `Add Faculty` button, which will redirect you to add faculty form. All displayed information in form has to be filled and complete, but all of them can be later changed. After filling of all possible values `Add Faculty` button has to be hit, if successful you will be redirected to list of faculties.
 
 <kbd>![Add](https://rawgithub.com/CatUnicornKiller/user-doc/master/faculties-management/add.png)</kbd>
 
-### Edit faculty
-* _Path_: **Menu** -> **Management** -> **List of Faculties** -> click on existing **faculty name** in list
-
-Displayed form can be used for change some basic information about faculty. After change of datas **Edit faculty** button have to be pressed, if editation is successful then user should be redirected to [list of faculties](#list-of-all-faculties).
+From the list of faculties you can visit faculty detail page which contains editation form. Form can be used for change some basic information about faculty. After change of datas `Edit faculty` button have to be pressed, if editation is successful then you should be redirected to list of faculties
 
 <kbd>![Edit](https://rawgithub.com/CatUnicornKiller/user-doc/master/faculties-management/edit.png)</kbd>
 
 ## Events
 
-### Generate events table
-* _Path_: **Menu** -> **Events** -> **Events calendar** -> click on **Generate events table** button
-* _Another path_: **Menu** -> **Management** -> **List of All Events** -> click on **Generate events table** button
+Events are trips or meetings organized by officers. Organizing events is available for Contact Persons and higher users but some additional management is available only to National Officers.
 
-Accessible only to small amount of higher officers. Generated XLSX file will contain list of events which was visible in events calendar or list of all events. Every event in table should contain some basic information like organizers, deadlines and also list of participants. This table can be used as overall table of events for some time period.
+### List All Events
 
-### List all events
-* _Path_: **Menu** -> **Management** -> **List of All Events**
+NEO Assistants and more privileged officer can display list of all events (public and faculty-private) which are stored in **CUK** system. This is done in `Management` sidebar section and `List of All Events` link. Events on the list page can be filtered by given form and there is also generation of events table, which can be handy for season reports.
 
-NEO Assistants and more privileged officer can display list of all events (public and faculty-private) which are stored in **CUK**. Events can be filtered by given form and there is also generation of events table, which can be handy for season reports.
+### Generate Events Table
 
-## Events payment
+Accessible only to national officers and through `Generate Events Table` button right under mentioned list of all events. Generated XLSX file will contain list of events which was visible in events calendar or list of all events. Every event in table should contain some basic information like organizers, deadlines and also list of participants. This table can be used as overall table of events for some time period.
 
-### List of all transactions
-* _Path_: **Menu** -> **Management** -> **List of Transactions**
+## Events Payment
+
+Incomings can take part in events organized by officers and they can pay for events right away with integrated payment gateway. National officers have then access to all successful and even not successful transaction and their details.
 
 <kbd>![Transactions list](https://rawgithub.com/CatUnicornKiller/user-doc/master/events-payment/transactions-list.png)</kbd>
 
-### Transaction detail
-* _Path_: **Menu** -> **Management** -> **List of Transactions** -> click desired **transaction** in list
+List of all transactions is available through `Management` sidebar section and `List of Transactions` link. In here you can see transactions which corresponds to filtering options above the list.
+
+From the list of transactions you can display details about transaction by clicking on its ID. In here there should be table describing transaction details. If the transaction is paired with some participar event and incoming then there should be second table right below the first one which will give you brief overview about incoming and event.
 
 <kbd>![Transaction detail](https://rawgithub.com/CatUnicornKiller/user-doc/master/events-payment/transaction-detail.png)</kbd>
 
-### Generate transaction table
-* _Path_: **Menu** -> **Management** -> **List of Transactions** -> click on **Generate table** button
+### Generate Transaction Table
+
+Generation of table containing selected transaction is available on the list of transactions page. All transactions visible in here will be generated to the resulting table, visible transactions can be filtered with form above the list. Transaction table is then generated by clicking on `Generate Table` button right below the list of transactions. **CUK** system will after that generate CSV file which will contain some chosen details about desired transactions.
 
 <kbd>![Transaction table](https://rawgithub.com/CatUnicornKiller/user-doc/master/events-payment/transactions-table.png)</kbd>
 

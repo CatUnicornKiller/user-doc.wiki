@@ -50,8 +50,11 @@ Generation of table containing selected transaction is available on the list of 
 
 ## Feedback
 
-### Countries management
-* _Path_: **Menu** -> **Management** -> **Feedback Countries**
+Feedback is some amount of information which people who went abroad withing IFMSA exchange can add to **CUK** system. This part of system need management too and generally it can be accessed via `Feedback Management` section in sidebar.
+
+Most important manageable stuff is a list of visible countries on the Feedback homepage. Visible countries form is located under `Visible Countries` link in feedback management section. In here you can see list of all countries in the **CUK** system. For each country you can set if the exchange is active for this country and then number of contracts. After all your changes are done just hit `Save` button and do not remember to set the right contracts year at the top of the page.
+
+Another things you can manage is in `List of Feedback` page. In here you can find list of all feedback in the system with some extended filtering options. Every feedback detail is accessible through there and you can also delete some unnecessary feedback from the list. This is done by clicking on `trash` button right next to appropriate feedback.
 
 ## Showroom
 

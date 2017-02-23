@@ -58,20 +58,18 @@ Another things you can manage is in `List of Feedback` page. In here you can fin
 
 ## Showroom
 
-### List possible officers for showroom
-* _Path_: **Menu** -> **Showroom Management** -> **Add CUK member**
+Showroom is page containing some brief information about former and current officers and it is something like hall of fame. As such it is publicly accessible part of the system which has to be somehow managed. Management is available only to National Officers and can be found under `Showroom Management` section in sidebar.
 
-### Add CUK member
-* _Path_: **Menu** -> **Showroom Management** -> **Add CUK member** -> click on desired **officer** from lists
+### Add Persons to Showroom
 
-### Add non-CUK member
-* _Path_: **Menu** -> **Showroom Management** -> **Add non-CUK member**
+Basic feature is to be able to add **CUK** member to showroom, this is located in `Add CUK Member` page where you can find list of higher officers which can be added to showroom. If you decide to add one of them just click on the `Add to Showroom` link. After that you will be redirected to add officer form in which you can change some of the officer details. Most notably you can add some basic description and interesting information about officer. If your editation is done submit the form by hitting `Add Officer` button.
 
-### List officers which are in showroom
-* _Path_: **Menu** -> **Showroom Management** -> **Persons in Showroom**
+Because it is possible that you will want to add officer which is not registered in the system there is option how to add even this persons. Appropriate form is accessible through `Add non-CUK Member`, in here just fill all information and submit the form by clicking on `Add Officer` button.
 
-### Edit officer from showroom
-* _Path_: **Menu** -> **Showroom Management** -> **Persons in Showroom** -> click on **edit** button near desired officer
+### Manage Officers in Showroom
 
-### Delete officer from showroom
-* _Path_: **Menu** -> **Showroom Management** -> **Persons in Showroom** -> click on **trash** button near desired officer
+List of all officers which are currently in the showroom is visible under `Persons in Showroom` link. In here you can find list of officers grouped by their role with all of the visible information.
+
+If you want to change these information just click at the `pen` button which will redirect you to editation form. This form should be the same as for adding officers to showroom. If your editation is done just apply your changes by clicking on `Edit Showroom Officer` button.
+
+There is also removal feature accessible in the list of current showroom members. If you want to delete some officer from showroom just click on the `trash` button which will irreversibly delete person from showroom.

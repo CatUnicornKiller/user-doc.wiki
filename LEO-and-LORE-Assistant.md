@@ -120,22 +120,6 @@ Deletion of assigned incomings is also possible. To achieve that just go to the 
 
 ## CP Tasks
 
-### Default Tasks Management
-
-@todo
-
-### List of Default Tasks
-* _Path_: **Menu** -> **Officers Management** -> **Default Tasks Manager**
-
-### Add Default Task
-* _Path_: **Menu** -> **Officers Management** -> **Default Tasks Manager** -> click on **Add task** button
-
-### Edit Default Task
-* _Path_: **Menu** -> **Officers Management** -> **Default Tasks Manager** -> click on **Edit** link near desired default task
-
-### Delete Default Task
-* _Path_: **Menu** -> **Officers Management** -> **Default Tasks Manager** -> click on **trash** button near desired default task
-
 ### Delete Task
 * _Path_: **Menu** -> **Officers Management** -> **List of Officers** -> click on desired **officer** in list -> click on **Task Manager** link on desired assigned incoming -> click on **trash** button near desired task
 

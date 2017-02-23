@@ -73,3 +73,21 @@ List of all officers which are currently in the showroom is visible under `Perso
 If you want to change these information just click at the `pen` button which will redirect you to editation form. This form should be the same as for adding officers to showroom. If your editation is done just apply your changes by clicking on `Edit Showroom Officer` button.
 
 There is also removal feature accessible in the list of current showroom members. If you want to delete some officer from showroom just click on the `trash` button which will irreversibly delete person from showroom.
+
+## CP Tasks
+
+### Default Tasks Management
+
+@todo
+
+### List of Default Tasks
+* _Path_: **Menu** -> **Officers Management** -> **Default Tasks Manager**
+
+### Add Default Task
+* _Path_: **Menu** -> **Officers Management** -> **Default Tasks Manager** -> click on **Add task** button
+
+### Edit Default Task
+* _Path_: **Menu** -> **Officers Management** -> **Default Tasks Manager** -> click on **Edit** link near desired default task
+
+### Delete Default Task
+* _Path_: **Menu** -> **Officers Management** -> **Default Tasks Manager** -> click on **trash** button near desired default task

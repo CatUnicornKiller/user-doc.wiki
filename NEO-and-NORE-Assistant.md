@@ -76,18 +76,14 @@ There is also removal feature accessible in the list of current showroom members
 
 ## CP Tasks
 
+Tasks belong to Contact Person and are connected with one of the assigned incoming. They should represent one piece of work which Contact Person should do before, during and after incoming stay in hosting country. Management of particular assigned incomings and appropriate tasks was described earlier, so let us introduce default tasks which might be used (and are visible) during tasks assignment to particular CP.
+
 ### Default Tasks Management
 
-@todo
+List of default tasks is available in `Officers Management` sidebar section under `Default Tasks Manager` link. In here all currently available default tasks should be visible alongside with management elements. All of these tasks here are visible and applicable on assignment of regular tasks to CP and his/hers incomings.
 
-### List of Default Tasks
-* _Path_: **Menu** -> **Officers Management** -> **Default Tasks Manager**
+If you want to add default task just click on the `Add Task` button which will redirect you to add task form. In here fill short description of task and some further "good to know" notes. After that submit your changes by clicking on `Add Task` button again.
 
-### Add Default Task
-* _Path_: **Menu** -> **Officers Management** -> **Default Tasks Manager** -> click on **Add task** button
+Editation of tasks can be done by clicking on its description which will lead you to default task details page. Where there is the same form like for add task functionality. If your changes are done simply hit `Edit Task` button which will save changes.
 
-### Edit Default Task
-* _Path_: **Menu** -> **Officers Management** -> **Default Tasks Manager** -> click on **Edit** link near desired default task
-
-### Delete Default Task
-* _Path_: **Menu** -> **Officers Management** -> **Default Tasks Manager** -> click on **trash** button near desired default task
+The last feature of default tasks is their deletion. On the default tasks list page you can see `trash` buttons in the table. Every button belong to appropriate row and appropriate task. If you click on it, default task in the row will be irreversibly deleted.

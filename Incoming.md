@@ -10,19 +10,21 @@ Welcome screen is visible after you successfully login into system. This page se
 - **Events photos** is section which show some randomly chosen images from events which was organized through **CUK** system.
 - **CUK statistics** is some kind of statistics and interesting information with few numbers relevant to **CUK** and that particular instance of this system.
 
-## Incomings
+## Incomings Profile
 
-### Incoming profile
-* _Path_: **Menu** -> **My Incoming Profile**
+Information about you and your account are summarized in the `My Incoming Profile` page accessible through the sidebar. Information stated here are visible in the same form to the officers from hosting country. You can find here some details about your profile and below the initial table, there is list of events to which you are signed up.
 
-### Hosting IFMSA hierarchy
-* _Path_: **Menu** -> **IFMSA Hierarchy**
+## General information
 
-### General information
-* _Path_: **Menu** -> **General Information**
+@todo
 
-### Faculty information
-* _Path_: **Menu** -> **Faculty Information**
+## Faculty information
+
+@todo
+
+## Hosting IFMSA Hierarchy
+
+IFMSA Hierarchy accessible through `IFMSA Hierarchy` link in the sidebar, reflects current hosting officers registered in the **CUK** system, so you can find here quite up-to-date information with names, emails, images and faculties to which officers belong to. Officers are displayed in some kind of cards and are divided by their roles.
 
 ## Events
 

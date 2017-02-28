@@ -128,15 +128,14 @@ Deletion of assigned incomings is also possible. To achieve that just go to the 
 
 ## CP Tasks
 
+Tasks can be assigned to Contact Persons and their particular assigned incomings. It should be the list of things which has to be done before, during and after incoming exchange stay. And you have the rights to manage these tasks.
 
+To get to management you have to find appropriate officer in the list of officers and then find desired incoming assigned to the officer. All assigned incomings are collapsible on click, which will reveal assigned incoming management panel. In here you can find `Task Manager` link alongside with information about completed tasks by the officer.
 
-@todo
+If you get to the `Task Manager` you will see some basic information about assigned incoming and under the table there is the list of all tasks with description and status of completeness.
 
-### Delete Task
-* _Path_: **Menu** -> **Officers Management** -> **List of Officers** -> click on desired **officer** in list -> click on **Task Manager** link on desired assigned incoming -> click on **trash** button near desired task
+If you want to add new task, click on the `Add Tasks` button which will lead you to add tasks form. In here you can find all default tasks (mentioned later - _NEO and NORE Assistant_) which you can assign to officer and you can even add your own ones. By default there is only one added custom task, but you can add more by clicking on `Add New Task` button which will append one row to the form. Please note that only selected tasks will be assigned to the officer!. After you check and add all desired tasks just click on the `Add Tasks` button which will assign them to the officer.
 
-### Edit Tasks
-* _Path_: **Menu** -> **Officers Management** -> **List of Officers** -> click on desired **officer** in list -> click on **Task Manager** link on desired assigned incoming -> click on **Edit tasks** button
+Modification of assigned tasks is also possible, through `Edit Tasks` button which leads to tasks modification form. In here you can change description and notes for tasks and even modify order of tasks in which they will be visible to the officer. Lesser number means higher priority and the task will be "more on the top". If your changes are done save them by clicking on `Edit Tasks` button.
 
-### Add Tasks
-* _Path_: **Menu** -> **Officers Management** -> **List of Officers** -> click on desired **officer** in list -> click on **Task Manager** link on desired assigned incoming -> click on **Add tasks** button
+Assigned tasks can be also deleted this should be done through `trash` button in the list of all tasks assigned to the officer and particular incoming. Deletion is irreversible and in this case you will have to add new tasks to replace the deleted ones.

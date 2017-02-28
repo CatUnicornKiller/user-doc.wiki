@@ -26,29 +26,17 @@ Welcome screen is visible after you successfully login into system. This page se
 
 ## Events
 
-Events are trips or meetings organized by officers on which incomings can signup and eventually take part in them. Events can be public or faculty-private, users usually can see only those which belongs to their faculty or are public. Incomings are able to signup for events and even pay for them using integrated payment gateway.
+Events are trips or meetings organized by officers on which incomings can signup and eventually take part in them. Events are organized for particular faculties and users can see only those which belongs to their faculty. Incomings are able to signup for events and even pay for them using integrated payment gateway.
 
-### Events calendar
-* _Path_: **Menu** -> **Events**
+Events calendar can be found under `Events` link in the left sidebar. In there you can see all possible events which are suitable for you if they match given filtering options. Events are displayed in some sort of cards which should give you overall picture about particular event.
 
-In there you can see all possible events which are suitable for you if they match given filtering options. Events are displayed in some sort of cards which should give you overall picture about particular event. Details about events can be displayed after clicking on _Event Details_ link.
+If you want to see more details about event just click on the `Event Details` link. This will redirect you to page, where all possible details about event, which organizer gave during event creation are visible. At the bottom of the event detail there is table of participant in where all signup incomings are displayed.
 
-### Event profile
-* _Path_: **Menu** -> **Events** -> click on desired **event**
+Right above the list of signup incomings there is signup options for you. As incoming you are able to signup for the interesting events by clicking on `Sign Up!` button. Please note that after signup deadline exceeds you will not be able to unsign from event.
 
-All possible detail about event which organizer gave during event creation are visible here. Plus author and other suitable officers can upload images which are related to event, get to modification page or even delete event from here. At the bottom of event detail there is table of participant in where all signup incomings are displayed.
-
-### SignUp as event participant
-* _Path_: **Menu** -> **Events** -> click on desired **event** -> click on **Sign up** button
-
-As incoming you are able to go through events in calendar and potentionally signup for the interesting ones. After that if event has some price it can be payed through payment gateway. This procedure is described on [[separated page|Events payment]]. Please note that after signup deadline exceeds you will not be able to unsign from event.
-
-### UnSign from event
-* _Path_: **Menu** -> **Events** -> click on desired **event** -> click on **Unsign** button
-
-Unsigning from event is very easy, but please think about consequences, if you already payed for event and you unsign there is no automatic refund of your money, you have to resolve this with your CP or some of the officers from hosting country. On the other hand if you already payed and unsigned and then signup again your payment status will be again payed, **CUK** stores this information and match you with previously executed payment.
-
-### Pay for event
-* _Path_: **Menu** -> **Events** -> **Event calendar** -> click on desired **event** -> click on **Pay for event** button
+If the event is not for free you should see payment options on the event detail page (see picture below). You have to pay the price stated in the event details. Good news is there is integrated payment gateway and payment are done in classical "internet payments" way. You just have to click on the `Pay For Event` button and prepare your card details.
 
 <kbd>![Pay](https://rawgithub.com/CatUnicornKiller/user-doc/master/events-payment/pay.png)</kbd>
+
+Unsigning from event is quite easy and can be done through `Unsign` button. But please think about consequences, if you already payed for event and you unsign there is no automatic refund of your money, you have to resolve this with your CP or some of the officers from hosting country. On the other hand if you already payed and unsigned and then signup again your payment status will be again payed, **CUK** stores this information and match you with previously executed payment.
+

@@ -4,7 +4,7 @@ Corresponds to _Contact Person_ in IFMSA organization hierarchy and as such it i
 
 ## Welcome Screen
 
-Welcome screen is visible after you successfully login into system. This page serves as some kind of dashboard for, there are few things which can be displayed, list of these things is written below.
+Welcome screen is visible after you successfully login into system. This page serves as some kind of dashboard, there are few things which can be displayed, list of these things is written below.
 
 <kbd>![Welcome](https://rawgithub.com/CatUnicornKiller/user-doc/master/welcome-screen/welcome.png)</kbd>
 
@@ -34,7 +34,7 @@ On the tasks detail page there is short profile information about incoming and t
 
 ## Events
 
-Events are trips or meetings organized by officers on which incomings can signup and eventually take part in them. Events can be public or faculty-private and incomings usually can see only those which belongs to their faculty or are public. Incomings are able to signup for events and even pay for them using integrated payment gateway.
+Events are trips or meetings organized by officers on which incomings can signup and eventually take part in them. Events can be organized to particular faculties and incomings can see only those which were assigned to their faculty. Incomings are able to signup for events and even pay for them using integrated payment gateway.
 
 Calendar which contains all events can be found in `Events` section under `Events calendar` link. This will lead you to page where you can see all possible events which are suitable for you, if they match given filtering options. Events are displayed in cards which should give you overall picture about particular event. Details about events can be displayed after clicking on `Event Details` link.
 
@@ -42,11 +42,11 @@ All possible detail about event which organizer gave during event creation are t
 
 ### Add Event
 
-Events can be added through `Events` section and `Add Event` link which will redirect you to the form. All Contact Persons can create events, public ones or faculty-private ones. These events are then visible in events calendar to suitable users. During creation there are few details which should be given. _Event name_ is human readable identifier of trip. _Start date and time_ and _End date and time_ are rough date and time expectation of event. Interesting field is _Signup deadline_ this date is maximal timepoint from which event is sealed and incomings cannot signup for it. Quite important is _Price_ value, this indicates amount of money which incomings will pay using payment gateway. _Capacity_ value stands for maximum number of signup incomings. Uploaded image _Event logo_ will be visible in events calendar.
-
+Events can be added through `Events` section and `Add Event` link which will redirect you to the form. All Contact Persons can create events for particular faculties. These events are then visible in events calendar to suitable users. During creation there are few details which should be given. _Event name_ is human readable identifier of trip. _Start date and time_ and _End date and time_ are rough date and time expectation of event. Interesting field is _Signup deadline_ this date is maximal timepoint from which event is sealed and incomings cannot signup for it. Quite important is _Price_ value, this indicates amount of money which incomings will pay using payment gateway. _Capacity_ value stands for maximum number of signup incomings. Uploaded image _Event logo_ will be visible in events calendar.
+p
 ### Modify or Delete Event
 
-CP which created event can of course modify it, this privilege is also given to LEOs and LOREs of faculty where event was created and then to NEO Assistans and users with higher privileges. To modify particular event just go to its details page and hit `Modify Event` button at the bottom of the page. All form fields in editation form are same as for add event form, therefore no further description is needed. If you want to upload images to event, this can done through _drag 'n drop_ field on event detail page. Note that event cannot be private in sense of nobody can see it, only faculty-private and public events are allowed.
+CP which created event can of course modify it, this privilege is also given to LEOs and LOREs of faculty where event was created and then to NEO Assistans and users with higher privileges. To modify particular event just go to its details page and hit `Modify Event` button at the bottom of the page. All form fields in editation form are same as for add event form, therefore no further description is needed. If you want to upload images to event, this can done through _drag 'n drop_ field on event detail page.
 
 As for modification, event have to be deleted through event details page where there is `Delete Event` button. For this action same access rules are configured as for event modification. Therefore there is only limited number of users who can do this. After triggering deletion there is no way back, this action is irreversible from the perspective of normal user.
 

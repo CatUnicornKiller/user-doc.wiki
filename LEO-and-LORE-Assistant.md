@@ -60,6 +60,14 @@ On the officers detail page there are two sections `List of Events` and `List of
 
 The last column of both tables contains field in which points for organization of event or coorganization can be assigned. After you assign all points you wanted, you have to save the state by clicking on `Modify Points` or `Modify Coorganization Points` buttons.
 
+### Extra Points for Aside Activities
+
+Alongside points for events organized through **CUK** system, officers can get extra points for activities aside system. These points can be assigned within officer profile and even can have description for what points were gained.
+
+The full list of all extra points can be found right above list of events and coorganized events in officer profile. Under the list there is `Add Extra Points` button which will redirect you to add extra points form. In here fill description and number of points and hit `Add Extra Points` button again. New points should be added to list and overall count of points assigned to officer.
+
+There is no option how to modify assigned points, but it should not be necessary you can always delete them by clicking on `trash` button and reassign them with add extra points form.
+
 ## Incomings Management
 
 Like for officers you as the local assistant are able to view and manage incomings registered in **CUK** system. Please note that registered incomings are not internally bounded with the ones from the *IFMSA Remote* section, so they cannot for instance see details about their contact persons in the system.
@@ -119,6 +127,10 @@ On the officer profile find *List of Incomings* section which contains collapsib
 Deletion of assigned incomings is also possible. To achieve that just go to the profile of the contact person with desired incoming and in *List of Incomings* section click on the `trash` button near incoming name. This will remove assignment and contact person will not see the incoming in his/hers list anymore.
 
 ## CP Tasks
+
+
+
+@todo
 
 ### Delete Task
 * _Path_: **Menu** -> **Officers Management** -> **List of Officers** -> click on desired **officer** in list -> click on **Task Manager** link on desired assigned incoming -> click on **trash** button near desired task

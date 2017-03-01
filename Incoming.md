@@ -1,5 +1,7 @@
 # Incoming
 
+Only users in the **CUK** system who are not hosting officers and have separated registration. The main purpose to be part of this system is to be able to get some general information about your exchange stay and be able to explore and signup for events which are held by hosting country. Now lets explore **CUK** more.
+
 ## Welcome screen
 
 Welcome screen is visible after you successfully login into system. This page serves as some kind of dashboard, there are few things which can be displayed, list of these things is written below.
@@ -14,13 +16,13 @@ Welcome screen is visible after you successfully login into system. This page se
 
 Information about you and your account are summarized in the `My Incoming Profile` page accessible through the sidebar. Information stated here are visible in the same form to the officers from hosting country. You can find here some details about your profile and below the initial table, there is list of events to which you are signed up.
 
-## General information
+## General Information
 
-@todo
+General information concerning your exchange can be found under `General Information` link in the sidebar. In here you should see articles written by hosting officers which should give you overview over the system and mainly what to do before, during or after your exchange. For that purpose there are collapsible articles hidden under `Before Clerkship`, `During Clerkship` and `After Clerkship` sections.
 
-## Faculty information
+## Faculty Information
 
-@todo
+Above general information are the same for the incomings from all faculties. But there are also articles which should be more focused on your hosting faculty. You can find it under `Faculty Information` link in the sidebar. It is article written entirely by officers from your hosting faculty and should contain faculty relevant information.
 
 ## Hosting IFMSA Hierarchy
 
